@@ -10,6 +10,27 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 - TestFlight 公测 / Public beta：<https://testflight.apple.com/join/49dRUA4r>
 - 公测交流群 / Community：QQ 群 138221712 · Telegram（App 内「设置 → 关于」可直接加入）
 
+## 正式版与公测版 / App Store vs. TestFlight
+
+| | App Store 正式版 | TestFlight 公测版 |
+|---|---|---|
+| 获取方式 | App Store 下载，自动更新 | 用上面的公测链接加入 TestFlight |
+| 更新节奏 | 经过完整测试与苹果审核后发布，稳定优先 | 新功能和修复先在这里发布，更新更快，偶有小问题 |
+| 当前版本 | 1.1.2 | 1.1.2；1.1.3 公测审核中 |
+| Pro 功能 | 免费体验 30 次，之后可选月付 / 年付 / 终身买断 | 公测期间免费使用全部 Pro 功能 |
+| 网盘 | 不含 Google Drive | 含 Google Drive |
+| 交流群入口 | 无 | 「设置 → 关于」可加入 QQ 群 / Telegram |
+| 能否同时安装 | 不能：两者是同一个 App，安装其中一个会替换另一个，来源、收藏、播放进度等数据保留 | 同左 |
+
+- 公测版构建一般 90 天后过期，请保持 TestFlight 更新；想要稳定使用请选 App Store 正式版。
+- 内测版（Internal）只给开发者自己装机验证，不对外发放。
+
+| | App Store | TestFlight beta |
+|---|---|---|
+| Updates | Released after full testing and App Review; stability first | New features and fixes land here first; faster, may have rough edges |
+| Pro | 30 free plays, then monthly / yearly / lifetime | All Pro features free during the beta |
+| Google Drive | Not included | Included |
+
 ## 主要功能 / Features
 
 **片源 / Sources**
