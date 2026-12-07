@@ -10,13 +10,18 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 - TestFlight 公测 / Public beta：<https://testflight.apple.com/join/49dRUA4r>
 - 公测交流群 / Community：QQ 群 138221712 · Telegram（App 内「设置 → 关于」可直接加入）
 
+## 第三方服务 / Third-party services
+
+- Trakt：可在「设置 → 外部服务 → Trakt」用设备码一键连接你自己的 Trakt 账号，同步观看记录；记录由你的设备直接发送到 Trakt，开发者不会收到你的令牌或观看记录。SVPlayer 使用 Trakt，但未获得 Trakt 的认可或认证。
+- Trakt: connect your own Trakt account in Settings → External Services → Trakt (device-code sign-in) to sync your watch history; data goes directly from your device to Trakt. **SVPlayer uses Trakt but is not endorsed or certified by Trakt.**
+
 ## 正式版与公测版 / App Store vs. TestFlight
 
 | | App Store 正式版 | TestFlight 公测版 |
 |---|---|---|
 | 获取方式 | App Store 下载，自动更新 | 用上面的公测链接加入 TestFlight |
 | 更新节奏 | 经过完整测试与苹果审核后发布，稳定优先 | 新功能和修复先在这里发布，更新更快，偶有小问题 |
-| 当前版本 | 1.1.2 | 1.1.2；1.1.3 公测审核中 |
+| 当前版本 | 1.1.3 | 1.1.3 |
 | Pro 功能 | 免费体验 30 次，之后可选月付 / 年付 / 终身买断 | 公测期间免费使用全部 Pro 功能 |
 | 网盘 | 不含 Google Drive | 含 Google Drive |
 | 交流群入口 | 无 | 「设置 → 关于」可加入 QQ 群 / Telegram |
