@@ -12,8 +12,8 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 
 ## 第三方服务 / Third-party services
 
-- Trakt：可在「设置 → 外部服务 → Trakt」用设备码一键连接你自己的 Trakt 账号，同步观看记录；记录由你的设备直接发送到 Trakt，开发者不会收到你的令牌或观看记录。SVPlayer 使用 Trakt，但未获得 Trakt 的认可或认证。
-- Trakt: connect your own Trakt account in Settings → External Services → Trakt (device-code sign-in) to sync your watch history; data goes directly from your device to Trakt. **SVPlayer uses Trakt but is not endorsed or certified by Trakt.**
+- Trakt：可在「设置 → 同步与备份 → Trakt 观看记录同步」用设备码一键连接你自己的 Trakt 账号，同步观看记录；记录由你的设备直接发送到 Trakt，开发者不会收到你的令牌或观看记录。SVPlayer 使用 Trakt，但未获得 Trakt 的认可或认证。
+- Trakt: connect your own Trakt account in Settings → Sync & Backup → Trakt (device-code sign-in) to sync your watch history; data goes directly from your device to Trakt. **SVPlayer uses Trakt but is not endorsed or certified by Trakt.**
 
 ## 正式版与公测版 / App Store vs. TestFlight
 
@@ -21,8 +21,8 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 |---|---|---|
 | 获取方式 | App Store 下载，自动更新 | 用上面的公测链接加入 TestFlight |
 | 更新节奏 | 经过完整测试与苹果审核后发布，稳定优先 | 新功能和修复先在这里发布，更新更快，偶有小问题 |
-| 当前版本 | 1.1.3 | 1.1.3 |
-| Pro 功能 | 免费体验 30 次，之后可选月付 / 年付 / 终身买断 | 公测期间免费使用全部 Pro 功能 |
+| 版本 | 以 App Store 产品页为准 | 1.1.9，具体构建以 TestFlight 显示为准 |
+| Pro 功能 | 免费体验 30 次，之后可选月付 / 年付 / 终身买断 | 沙盒购买不扣款，不产生正式版权益。两版可共用 30 次体验计数 |
 | 网盘 | 不含 Google Drive | 含 Google Drive |
 | 交流群入口 | 无 | 「设置 → 关于」可加入 QQ 群 / Telegram |
 | 能否同时安装 | 不能：两者是同一个 App，安装其中一个会替换另一个，来源、收藏、播放进度等数据保留 | 同左 |
@@ -33,21 +33,21 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 | | App Store | TestFlight beta |
 |---|---|---|
 | Updates | Released after full testing and App Review; stability first | New features and fixes land here first; faster, may have rough edges |
-| Pro | 30 free plays, then monthly / yearly / lifetime | All Pro features free during the beta |
+| Pro | 30 free uses, then monthly / yearly / lifetime | Sandbox purchases are free and do not grant App Store access. Trial usage can carry over between versions. |
 | Google Drive | Not included | Included |
 
 ## 主要功能 / Features
 
 **片源 / Sources**
 - Emby、Jellyfin、Plex 媒体服务器（双向同步观看进度）
-- NAS 与本地网络：SMB、WebDAV、NFS、FTP/SFTP、DLNA、AList、CloudDrive2，局域网自动发现
+- NAS 与本地网络：SMB、WebDAV、NFS、FTP/SFTP、DLNA、AList、CloudDrive2，支持在局域网发现设备（受平台和网络权限限制）
 - 网盘：百度网盘、阿里云盘、夸克、天翼云盘、移动云盘、115、光鸭云盘、OneDrive、Dropbox 等
 - IPTV 直播订阅（M3U / EPG），支持多线路、自动识别 APTV 专用源
 
 **媒体库 / Library**
 - 海报墙与自动刮削（TMDB，可填自己的 Key），大片库（上万部）快速浏览与排序
 - 多源评分：IMDb、烂番茄、Metacritic、Trakt、Letterboxd 等（无需配置即可显示，也可填自己的 MDBList 密钥）
-- 收藏、观看记录、继续观看，iCloud 同步（可按来源、按设备类型分别控制）
+- 收藏、观看记录、继续观看和 iCloud 同步，可在「同步与备份」管理同步内容
 - 私密空间与无痕播放
 
 **播放 / Playback**
@@ -65,7 +65,18 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 **连接服务 / Services**
 - Trakt 一键登录（配对码 / 扫码），同步观看记录与追剧
 
+**1.1.9 公测功能 / Beta features**
+- iPhone、iPad 和 Mac 支持本地文件备份。在「同步与备份」管理 Apple TV 登录同步。首次同步时，请在手机和电视上同时打开 SVPlayer。
+- 同一 iCloud 账号下的共用电视也能收到支持的来源登录信息，不包括私密来源、FTP、SFTP 和 Google Drive。要停止接收，请在电视上关闭「接收来源授权」。已有登录会保留。手机把来源设为私密后，电视收到同步标记才会隐藏该来源。删除前请看确认框，选择「从所有设备删除」会影响其他设备。
+- Manage Apple TV sign-ins in Sync & Backup. Local file backups are available on iPhone, iPad and Mac. Open SVPlayer on both devices for the first sync. Shared TVs using the same iCloud account can also receive sign-ins. Private sources, FTP, SFTP and Google Drive are excluded. Turning off Receive Source Authorization on the TV keeps existing sign-ins. Marking a source private on your phone hides it on the TV once the change syncs. Check the confirmation before deleting a source. Deletion can sync across devices.
+
 ## 版本记录 / Release Notes
+
+### 1.1.9（TestFlight 112）
+- 修复长时间通过 SMB 读取视频时可能发生的崩溃。删除私密来源时只移除本机连接。新增智能填充和网络点播预加载目标时长。
+- iPhone、iPad 和 Mac 支持从文件导入 M3U 列表、本地备份、恢复预览和撤销。备份不含私密来源、本地目录、IPTV、直链、密码和令牌。恢复会替换范围内的本机数据，请先预览。如需撤销，请在其他同步操作或退出应用前立即执行。
+- 改进 Apple TV 无线局域网上传、夸克和天翼云盘播放，以及 SMB 和 WebDAV 连接。百度网盘按原画播放。
+- Fixes a crash during long SMB playback and keeps private source deletions local. Adds Smart Fill and adjustable network preloading. On iPhone, iPad and Mac, import M3U files and preview or undo local restores. Improves Wi-Fi uploads on Apple TV, NAS connections, and Quark and Tianyi playback.
 
 ### 1.1.3（TestFlight 公测）
 - 直播卡片模式与频道预览；播放失败自动重试并切到下一个频道
