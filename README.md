@@ -6,7 +6,7 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 
 ## 下载 / Download
 
-- App Store：搜索 “SVPlayer”（iPhone / iPad / Apple TV / Mac）
+- [App Store 下载 SVPlayer](https://apps.apple.com/app/id6834414490)（iPhone / iPad / Apple TV / Mac）
 - TestFlight 公测 / Public beta：<https://testflight.apple.com/join/49dRUA4r>
 - 公测交流群 / Community：QQ 群 138221712 · Telegram（App 内「设置 → 关于」可直接加入）
 
@@ -21,7 +21,7 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 |---|---|---|
 | 获取方式 | App Store 下载，自动更新 | 用上面的公测链接加入 TestFlight |
 | 更新节奏 | 经过完整测试与苹果审核后发布，稳定优先 | 新功能和修复先在这里发布，更新更快，偶有小问题 |
-| 版本 | 以 App Store 产品页为准 | 1.1.9，具体构建以 TestFlight 显示为准 |
+| 版本 | 1.1.9（114） | 1.1.9，具体构建以 TestFlight 显示为准 |
 | Pro 功能 | 免费体验 30 次，之后可选月付 / 年付 / 终身买断 | 沙盒购买不扣款，不产生正式版权益。两版可共用 30 次体验计数 |
 | 网盘 | 不含 Google Drive | 含 Google Drive |
 | 交流群入口 | 无 | 「设置 → 关于」可加入 QQ 群 / Telegram |
@@ -65,12 +65,23 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 **连接服务 / Services**
 - Trakt 一键登录（配对码 / 扫码），同步观看记录与追剧
 
-**1.1.9 公测功能 / Beta features**
+**1.1.9 备份与登录同步 / Backups and sign-in sync**
 - iPhone、iPad 和 Mac 支持本地文件备份。在「同步与备份」管理 Apple TV 登录同步。首次同步时，请在手机和电视上同时打开 SVPlayer。
 - 同一 iCloud 账号下的共用电视也能收到支持的来源登录信息，不包括私密来源、FTP、SFTP 和 Google Drive。要停止接收，请在电视上关闭「接收来源授权」。已有登录会保留。手机把来源设为私密后，电视收到同步标记才会隐藏该来源。删除前请看确认框，选择「从所有设备删除」会影响其他设备。
 - Manage Apple TV sign-ins in Sync & Backup. Local file backups are available on iPhone, iPad and Mac. Open SVPlayer on both devices for the first sync. Shared TVs using the same iCloud account can also receive sign-ins. Private sources, FTP, SFTP and Google Drive are excluded. Turning off Receive Source Authorization on the TV keeps existing sign-ins. Marking a source private on your phone hides it on the TV once the change syncs. Check the confirmation before deleting a source. Deletion can sync across devices.
 
 ## 版本记录 / Release Notes
+
+### 1.1.9（App Store 114）
+
+- 新增智能填充，可自动减少影片黑边。播放设置支持调整网络点播的预加载时长。
+- Apple TV 可同步同一 iCloud 账号下支持的来源登录信息。共用电视也会收到，私密来源除外。可在电视「同步与备份」中关闭「接收来源授权」。
+- iPhone、iPad 和 Mac 支持导入 M3U 文件、导出本地备份、预览和撤销恢复。恢复会替换所选的本机数据，请先预览。
+- 优化 iPhone 文件夹滚动、AirPlay 视频投屏、播放手势和字幕布局。修复长时间通过 SMB 播放可能崩溃、离线续传可能误报失败的问题。
+- 改进 Apple TV 遥控器焦点、无线局域网上传和部分网盘播放，优化 SMB 与 WebDAV 连接。
+- Smart Fill reduces black bars. You can adjust the streaming buffer duration. Apple TV can receive supported sign-ins through iCloud, including on shared TVs. See the controls and exclusions above.
+- On iPhone, iPad and Mac, import M3U files, export backups and preview or undo a restore. Preview first, as restoring replaces the selected local data.
+- Improved iPhone folder scrolling, AirPlay, gestures, subtitle layout, Apple TV focus, Wi-Fi uploads, cloud playback and network connections. Fixed a possible crash during extended SMB playback and a false error when resuming downloads.
 
 ### 1.1.9（TestFlight 113）
 - 在「关于与反馈 → 本版新功能」可重看新增功能介绍。Apple TV 显示无线传输更新，iPhone、iPad 和 Mac 显示本地备份与 M3U 导入。
