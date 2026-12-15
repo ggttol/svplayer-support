@@ -40,7 +40,7 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 
 **片源 / Sources**
 - Emby、Jellyfin、Plex 媒体服务器（双向同步观看进度）
-- NAS 与本地网络：SMB、WebDAV、NFS、FTP/SFTP、DLNA、AList、CloudDrive2，支持在局域网发现设备（受平台和网络权限限制）
+- NAS 与本地网络：SMB、WebDAV、NFS、FTP/SFTP、AList、CloudDrive2，支持在局域网发现设备（受平台和网络权限限制）
 - 网盘：百度网盘、阿里云盘、夸克、天翼云盘、移动云盘、115、光鸭云盘、OneDrive、Dropbox 等
 - IPTV 直播订阅（M3U / EPG），支持多线路、自动识别 APTV 专用源
 
@@ -71,6 +71,13 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 - Manage Apple TV sign-ins in Sync & Backup. Local file backups are available on iPhone, iPad and Mac. Open SVPlayer on both devices for the first sync. Shared TVs using the same iCloud account can also receive sign-ins. Private sources, FTP, SFTP and Google Drive are excluded. Turning off Receive Source Authorization on the TV keeps existing sign-ins. Marking a source private on your phone hides it on the TV once the change syncs. Check the confirmation before deleting a source. Deletion can sync across devices.
 
 ## 版本记录 / Release Notes
+
+### 1.1.9（TestFlight 113）
+- 在「关于与反馈 → 本版新功能」可重看新增功能介绍。Apple TV 显示无线传输更新，iPhone、iPad 和 Mac 显示本地备份与 M3U 导入。
+- 优化 iPhone 网盘与 SMB 文件夹滚动、AirPlay 投屏、播放手势、字幕排版和 Apple TV 遥控器焦点。修复暂停后继续下载可能误报失败的问题。
+- 暂停 DLNA 投屏和媒体源浏览。已有 DLNA 来源暂时隐藏，配置保留。仍可使用 AirPlay。
+- Reopen What’s New in About & Feedback. This update improves folder scrolling on iPhone, AirPlay, gestures, subtitle layout and Apple TV focus. It also fixes a false error when resuming downloads.
+- DLNA casting and browsing are paused. Existing source settings are retained but hidden. AirPlay remains available.
 
 ### 1.1.9（TestFlight 112）
 - 修复长时间通过 SMB 读取视频时可能发生的崩溃。删除私密来源时只移除本机连接。新增智能填充和网络点播预加载目标时长。
