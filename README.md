@@ -21,7 +21,7 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 |---|---|---|
 | 获取方式 | App Store 下载，自动更新 | 用上面的公测链接加入 TestFlight |
 | 更新节奏 | 经过完整测试与苹果审核后发布，稳定优先 | 新功能和修复先在这里发布，更新更快，偶有小问题 |
-| 版本 | 1.1.9（114） | 1.1.10（115），可用构建以 TestFlight 显示为准 |
+| 版本 | 1.1.9（114） | 1.1.10（116），可用构建以 TestFlight 显示为准 |
 | Pro 功能 | 免费体验 30 次，之后可选月付 / 年付 / 终身买断 | 沙盒购买不扣款，不产生正式版权益。两版可共用 30 次体验计数 |
 | 网盘 | 不含 Google Drive | 含 Google Drive |
 | 交流群入口 | 无 | 「设置 → 关于」可加入 QQ 群 / Telegram |
@@ -75,6 +75,14 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 - Manage Apple TV sign-ins in Sync & Backup. Local file backups are available on iPhone, iPad and Mac. Open SVPlayer on both devices for the first sync. Shared TVs using the same iCloud account can also receive sign-ins. Private sources, FTP, SFTP and Google Drive are excluded. Turning off Receive Source Authorization on the TV keeps existing sign-ins. Marking a source private on your phone hides it on the TV once the change syncs. Check the confirmation before deleting a source. Deletion can sync across devices.
 
 ## 版本记录 / Release Notes
+
+### 1.1.10（TestFlight 116）
+- PGS 等图片字幕支持加粗、倾斜、缩放、调色和上下移动，无法直接替换字体。压制在视频画面中的字幕无法单独调整。
+- 字幕默认位置为 100%，点按显隐控制栏时不再上移。已保存的位置会保留。音量上限调整为 100%。
+- 优化夸克视频在原画访问受限时的播放处理。部分未识别影片可从更换海报进入手动匹配。修复 iPhone 详情页滚动时的顶部暗线。修复 Mac 在内存紧张时可能发生的崩溃。
+- Adjust the weight, slant, size, tint and position of PGS image subtitles. Their typeface is fixed. Burned-in captions cannot be changed separately.
+- Subtitles default to 100% position and stay in place when controls appear. Saved positions are preserved. Volume is capped at 100%.
+- Improved Quark playback when original-file access is restricted. Some unmatched titles can be identified from the poster picker. Fixed a dark line when scrolling on the iPhone detail page. Fixed a possible crash on Mac under memory pressure.
 
 ### 1.1.10（TestFlight 115）
 - 新增照片浏览、幻灯片和音乐播放。iPhone 和 iPad 支持滑动翻页、双击缩放、长按菜单和下拉退出。
