@@ -21,7 +21,7 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 |---|---|---|
 | 获取方式 | App Store 下载，自动更新 | 用上面的公测链接加入 TestFlight |
 | 更新节奏 | 经过完整测试与苹果审核后发布，稳定优先 | 新功能和修复先在这里发布，更新更快，偶有小问题 |
-| 版本 | 1.1.9（114） | 1.1.9，具体构建以 TestFlight 显示为准 |
+| 版本 | 1.1.9（114） | 1.1.10（115），可用构建以 TestFlight 显示为准 |
 | Pro 功能 | 免费体验 30 次，之后可选月付 / 年付 / 终身买断 | 沙盒购买不扣款，不产生正式版权益。两版可共用 30 次体验计数 |
 | 网盘 | 不含 Google Drive | 含 Google Drive |
 | 交流群入口 | 无 | 「设置 → 关于」可加入 QQ 群 / Telegram |
@@ -65,12 +65,22 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 **连接服务 / Services**
 - Trakt 一键登录（配对码 / 扫码），同步观看记录与追剧
 
+**1.1.10 公测功能 / Beta features**
+- 从文件夹浏览照片、播放幻灯片或听音乐，可用均衡器调整音色。首次浏览默认使用列表，已选布局会保留。
+- Browse photos, run a slideshow or play music with an equalizer. Folders default to list view and remember saved layouts.
+
 **1.1.9 备份与登录同步 / Backups and sign-in sync**
 - iPhone、iPad 和 Mac 支持本地文件备份。在「同步与备份」管理 Apple TV 登录同步。首次同步时，请在手机和电视上同时打开 SVPlayer。
 - 同一 iCloud 账号下的共用电视也能收到支持的来源登录信息，不包括私密来源、FTP、SFTP 和 Google Drive。要停止接收，请在电视上关闭「接收来源授权」。已有登录会保留。手机把来源设为私密后，电视收到同步标记才会隐藏该来源。删除前请看确认框，选择「从所有设备删除」会影响其他设备。
 - Manage Apple TV sign-ins in Sync & Backup. Local file backups are available on iPhone, iPad and Mac. Open SVPlayer on both devices for the first sync. Shared TVs using the same iCloud account can also receive sign-ins. Private sources, FTP, SFTP and Google Drive are excluded. Turning off Receive Source Authorization on the TV keeps existing sign-ins. Marking a source private on your phone hides it on the TV once the change syncs. Check the confirmation before deleting a source. Deletion can sync across devices.
 
 ## 版本记录 / Release Notes
+
+### 1.1.10（TestFlight 115）
+- 新增照片浏览、幻灯片和音乐播放。iPhone 和 iPad 支持滑动翻页、双击缩放、长按菜单和下拉退出。
+- 文件夹默认列表显示，可切换为网格。改进 Emby 和 Jellyfin 首页平台统计，修复资料库跨页筛选漏片。平台识别依赖服务器提供的元数据。
+- Added photo browsing, slideshows and music playback. On iPhone and iPad, swipe between photos, double-tap to zoom, press and hold for controls, or swipe down to close.
+- Folders now default to list view. Improved Home platform counts and fixed missing results across pages in Emby and Jellyfin libraries. Platform matching depends on server metadata.
 
 ### 1.1.9（App Store 114）
 
