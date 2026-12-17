@@ -21,7 +21,7 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 |---|---|---|
 | 获取方式 | App Store 下载，自动更新 | 用上面的公测链接加入 TestFlight |
 | 更新节奏 | 经过完整测试与苹果审核后发布，稳定优先 | 新功能和修复先在这里发布，更新更快，偶有小问题 |
-| 版本 | 1.1.9（114） | 1.1.10（116），可用构建以 TestFlight 显示为准 |
+| 版本 | iPhone、iPad、Apple TV 1.1.10（117）<br>Mac 1.1.9（114） | 1.1.10（116），可用构建以 TestFlight 显示为准 |
 | Pro 功能 | 免费体验 30 次，之后可选月付 / 年付 / 终身买断 | 沙盒购买不扣款，不产生正式版权益。两版可共用 30 次体验计数 |
 | 网盘 | 不含 Google Drive | 含 Google Drive |
 | 交流群入口 | 无 | 「设置 → 关于」可加入 QQ 群 / Telegram |
@@ -53,7 +53,7 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 **播放 / Playback**
 - 自研 SV 播放内核：4K、HDR10、HDR10+、杜比视界、杜比全景声，硬件解码优先、自动兼容
 - 画面与色彩：亮度、对比度、饱和度、伽马、色温与一键预设，低清画面放大
-- 字幕：内嵌 / 外挂（SRT、ASS、PGS 等），按画面大小缩放，可导入自定义字体，画中画显示字幕，AI 字幕
+- 字幕：内嵌 / 外挂（SRT、ASS、PGS 等），按画面大小缩放，可导入自定义字体，画中画显示字幕，支持在设备上识别语音生成字幕
 - 弹幕（兼容弹弹play）、片头片尾跳过、倍速与长按快进/快退、画中画、AirPlay
 - Apple TV：遥控器原生拖动进度、焦点预览
 
@@ -65,7 +65,7 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 **连接服务 / Services**
 - Trakt 一键登录（配对码 / 扫码），同步观看记录与追剧
 
-**1.1.10 公测功能 / Beta features**
+**1.1.10 照片与音乐 / Photos and music**
 - 从文件夹浏览照片、播放幻灯片或听音乐，可用均衡器调整音色。首次浏览默认使用列表，已选布局会保留。
 - Browse photos, run a slideshow or play music with an equalizer. Folders default to list view and remember saved layouts.
 
@@ -75,6 +75,17 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 - Manage Apple TV sign-ins in Sync & Backup. Local file backups are available on iPhone, iPad and Mac. Open SVPlayer on both devices for the first sync. Shared TVs using the same iCloud account can also receive sign-ins. Private sources, FTP, SFTP and Google Drive are excluded. Turning off Receive Source Authorization on the TV keeps existing sign-ins. Marking a source private on your phone hides it on the TV once the change syncs. Check the confirmation before deleting a source. Deletion can sync across devices.
 
 ## 版本记录 / Release Notes
+
+### 1.1.10（App Store 117） · iPhone / iPad / Apple TV
+
+- 在文件夹中浏览照片、播放幻灯片和音乐。文件夹默认显示列表，已选布局会保留。
+- 改进 Emby 和 Jellyfin 首页的平台统计，修复资料库按平台筛选时跨页漏片的问题。
+- PGS 等图片字幕支持缩放、调色、移动、加粗和倾斜。字幕默认位置为 100%，显示控制栏时保持原位。音量上限调整为 100%。
+- 优化夸克网盘播放。部分未识别影片可在更换海报时手动匹配。
+- Browse photos, start a slideshow or play music from a folder. Folders default to list view and remember your layout.
+- Improved platform counts on Home and fixed missing results across pages when filtering Emby and Jellyfin libraries by platform.
+- Resize, tint, move, bold or italicize PGS image subtitles. Subtitles default to 100% position and stay in place when controls appear. Volume is capped at 100%.
+- Improved Quark playback. You can match some unidentified titles manually from the poster picker.
 
 ### 1.1.10（TestFlight 116）
 - PGS 等图片字幕支持加粗、倾斜、缩放、调色和上下移动，无法直接替换字体。压制在视频画面中的字幕无法单独调整。
