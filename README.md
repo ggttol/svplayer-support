@@ -21,13 +21,14 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 |---|---|---|
 | 获取方式 | App Store 下载，自动更新 | 用上面的公测链接加入 TestFlight |
 | 更新节奏 | 经过完整测试与苹果审核后发布，稳定优先 | 新功能和修复先在这里发布，更新更快，偶有小问题 |
-| 版本 | 1.1.10（117），iPhone、iPad、Mac、Apple TV | 1.1.10（116），可用构建以 TestFlight 显示为准 |
+| 版本 | 1.1.10（117），iPhone、iPad、Mac、Apple TV | 1.1.11（118）已提交公测，实际可用版本以 TestFlight 显示为准 |
 | Pro 功能 | 免费体验 30 次，之后可选月付 / 年付 / 终身买断 | 沙盒购买不扣款，不产生正式版权益。两版可共用 30 次体验计数 |
 | 网盘 | 不含 Google Drive | 含 Google Drive |
 | 交流群入口 | 无 | 「设置 → 关于」可加入 QQ 群 / Telegram |
 | 能否同时安装 | 不能：两者是同一个 App，安装其中一个会替换另一个，来源、收藏、播放进度等数据保留 | 同左 |
 
-- 公测版构建一般 90 天后过期，请保持 TestFlight 更新；想要稳定使用请选 App Store 正式版。
+- 从 118 起，每个公测构建在对应平台开放公测 7 天后过期，内测和公测同时结束。期限从该平台开放公测时起算，晚安装不会顺延。请及时更新或切换到 App Store 正式版。
+- Starting with build 118, each build expires for both internal and public testers 7 days after public testing starts on that platform. Installing later does not extend the deadline.
 - 内测版（Internal）只给开发者自己装机验证，不对外发放。
 
 | | App Store | TestFlight beta |
@@ -75,6 +76,14 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 - Manage Apple TV sign-ins in Sync & Backup. Local file backups are available on iPhone, iPad and Mac. Open SVPlayer on both devices for the first sync. Shared TVs using the same iCloud account can also receive sign-ins. Private sources, FTP, SFTP and Google Drive are excluded. Turning off Receive Source Authorization on the TV keeps existing sign-ins. Marking a source private on your phone hides it on the TV once the change syncs. Check the confirmation before deleting a source. Deletion can sync across devices.
 
 ## 版本记录 / Release Notes
+
+### 1.1.11（TestFlight 118）
+- 改进离线下载列表的备份恢复。撤销清空历史时保留新播放进度，修复移出私密空间后文件未回到原目录的问题。
+- 修复部分 Emby 和 Plex 资料库翻页漏项，改善百度网盘拖动进度后的播放恢复。
+- 同一播放队列切集时保留音量和静音设置。优化画中画、后台播放、逐帧定位、照片预加载、音乐封面和 Apple TV 来源选择焦点。
+- Improved backup recovery for offline downloads. Undoing a history clear keeps newer playback progress. Fixed files not returning to their original folder after removal from private storage.
+- Fixed missing titles on some Emby and Plex library pages and improved playback recovery after seeking on Baidu Netdisk.
+- Volume and mute settings carry over between episodes in the same queue. Improved Picture in Picture, background playback, frame stepping, photo preloading, music artwork and remote focus in the Apple TV source picker.
 
 ### 1.1.10（App Store 117） · iPhone / iPad / Apple TV / Mac
 
