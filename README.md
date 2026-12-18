@@ -21,7 +21,7 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 |---|---|---|
 | 获取方式 | App Store 下载，自动更新 | 用上面的公测链接加入 TestFlight |
 | 更新节奏 | 经过完整测试与苹果审核后发布，稳定优先 | 新功能和修复先在这里发布，更新更快，偶有小问题 |
-| 版本 | iPhone、iPad、Apple TV 1.1.10（117）<br>Mac 1.1.9（114） | 1.1.10（116），可用构建以 TestFlight 显示为准 |
+| 版本 | 1.1.10（117），iPhone、iPad、Mac、Apple TV | 1.1.10（116），可用构建以 TestFlight 显示为准 |
 | Pro 功能 | 免费体验 30 次，之后可选月付 / 年付 / 终身买断 | 沙盒购买不扣款，不产生正式版权益。两版可共用 30 次体验计数 |
 | 网盘 | 不含 Google Drive | 含 Google Drive |
 | 交流群入口 | 无 | 「设置 → 关于」可加入 QQ 群 / Telegram |
@@ -76,7 +76,7 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 
 ## 版本记录 / Release Notes
 
-### 1.1.10（App Store 117） · iPhone / iPad / Apple TV
+### 1.1.10（App Store 117） · iPhone / iPad / Apple TV / Mac
 
 - 在文件夹中浏览照片、播放幻灯片和音乐。文件夹默认显示列表，已选布局会保留。
 - 改进 Emby 和 Jellyfin 首页的平台统计，修复资料库按平台筛选时跨页漏片的问题。
