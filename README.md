@@ -21,8 +21,8 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 |---|---|---|
 | 获取方式 | App Store 下载，自动更新 | 用上面的公测链接加入 TestFlight |
 | 更新节奏 | 经过完整测试与苹果审核后发布，稳定优先 | 新功能和修复先在这里发布，更新更快，偶有小问题 |
-| 版本 | 1.1.10（117），iPhone、iPad、Mac、Apple TV | 1.1.11（118）已提交公测，实际可用版本以 TestFlight 显示为准 |
-| Pro 功能 | 免费体验 30 次，之后可选月付 / 年付 / 终身买断 | 沙盒购买不扣款，不产生正式版权益。两版可共用 30 次体验计数 |
+| 版本 | 1.1.10（117），iPhone、iPad、Mac、Apple TV | 1.1.11（120）已提交公测，实际可用版本以 TestFlight 显示为准 |
+| Pro 功能 | 免费体验 30 次，之后可选月付 / 年付 / 终身买断 | 从 120 起，两版共用 30 次体验。测试版关闭购买，原沙盒购买不再解锁 |
 | 网盘 | 不含 Google Drive | 含 Google Drive |
 | 交流群入口 | 无 | 「设置 → 关于」可加入 QQ 群 / Telegram |
 | 能否同时安装 | 不能：两者是同一个 App，安装其中一个会替换另一个，来源、收藏、播放进度等数据保留 | 同左 |
@@ -34,7 +34,7 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 | | App Store | TestFlight beta |
 |---|---|---|
 | Updates | Released after full testing and App Review; stability first | New features and fixes land here first; faster, may have rough edges |
-| Pro | 30 free uses, then monthly / yearly / lifetime | Sandbox purchases are free and do not grant App Store access. Trial usage can carry over between versions. |
+| Pro | 30 free uses, then monthly / yearly / lifetime | From build 120, both versions share 30 free uses. Purchases are disabled in the beta. Past sandbox purchases no longer unlock Pro. |
 | Google Drive | Not included | Included |
 
 ## 主要功能 / Features
@@ -76,6 +76,18 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 - Manage Apple TV sign-ins in Sync & Backup. Local file backups are available on iPhone, iPad and Mac. Open SVPlayer on both devices for the first sync. Shared TVs using the same iCloud account can also receive sign-ins. Private sources, FTP, SFTP and Google Drive are excluded. Turning off Receive Source Authorization on the TV keeps existing sign-ins. Marking a source private on your phone hides it on the TV once the change syncs. Check the confirmation before deleting a source. Deletion can sync across devices.
 
 ## 版本记录 / Release Notes
+
+### 1.1.11（TestFlight 120）
+- 测试版与正式版共用 30 次体验。已购买正式版的用户如在测试版中未识别到会员，请回 App Store 正式版恢复购买，无需再次付费。
+- Both versions share 30 free uses. If the beta does not recognize your membership, restore purchases in the App Store version. You do not need to pay again.
+- 统一 iPhone、iPad、Apple TV 和 Mac 的播放控件及面板玻璃质感。
+- 在播放页按整剧或单集设置片头、片尾，支持微调一秒、分别清除和撤销。
+- 显示控制栏时字幕保持原位。改善横屏时下一集提示、统计浮窗与播放控件的布局。iPad 更容易切换时长显示，Apple TV 回退确认后焦点留在进度条。
+- 分集标题更易辨认。点击随机按钮关闭随机播放时恢复原播放模式，幻灯片音效按钮直达设置。
+- Matched the glass finish of player controls and panels across iPhone, iPad, Apple TV and Mac.
+- Set intro and credits markers per series or episode, adjust them by one second, clear either one or undo.
+- Subtitles stay in place when controls appear. Improved the next episode card and stats overlay in landscape, time toggling on iPad and timeline focus on Apple TV.
+- Clearer episode titles, shuffle mode restoration and direct access to audio effects from slideshows.
 
 ### 1.1.11（TestFlight 118）
 - 改进离线下载列表的备份恢复。撤销清空历史时保留新播放进度，修复移出私密空间后文件未回到原目录的问题。
