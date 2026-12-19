@@ -21,7 +21,7 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 |---|---|---|
 | 获取方式 | App Store 下载，自动更新 | 用上面的公测链接加入 TestFlight |
 | 更新节奏 | 经过完整测试与苹果审核后发布，稳定优先 | 新功能和修复先在这里发布，更新更快，偶有小问题 |
-| 版本 | 1.1.11（119），iPhone、iPad、Mac、Apple TV | 1.1.12（123）已提交公测，实际可用版本以 TestFlight 显示为准 |
+| 版本 | 1.1.11（119），iPhone、iPad、Mac、Apple TV | 1.1.12（124）分平台开放，实际可用版本以 TestFlight 显示为准 |
 | Pro 功能 | 免费体验 30 次，之后可选月付 / 年付 / 终身买断 | 从 120 起，两版共用 30 次体验。测试版关闭购买，原沙盒购买不再解锁 |
 | 网盘 | 不含 Google Drive | 含 Google Drive |
 | 交流群入口 | 无 | 「设置 → 关于」可加入 QQ 群 / Telegram |
@@ -76,6 +76,13 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 - Manage Apple TV sign-ins in Sync & Backup. Local file backups are available on iPhone, iPad and Mac. Open SVPlayer on both devices for the first sync. Shared TVs using the same iCloud account can also receive sign-ins. Private sources, FTP, SFTP and Google Drive are excluded. Turning off Receive Source Authorization on the TV keeps existing sign-ins. Marking a source private on your phone hides it on the TV once the change syncs. Check the confirmation before deleting a source. Deletion can sync across devices.
 
 ## 版本记录 / Release Notes
+
+### 1.1.12（TestFlight 124）
+
+- 新增「合光」开屏动画，按窗口比例切换横竖构图。静音播放约 2.7 秒，轻点屏幕、点击窗口或按 Apple TV 遥控器确认键即可跳过。
+- 从后台返回时不重播。通过外部链接进入、启用“减弱动态效果”或旁白时跳过动画。更新后的“本版新功能”会在开屏结束后出现。
+
+A silent 2.7-second animation now plays on cold launch. Tap, click or press Select on the Apple TV remote to skip. Returning to the app, following external links, or using Reduce Motion or VoiceOver skips the animation. What's New appears after it finishes.
 
 ### 1.1.12（TestFlight 123）
 
