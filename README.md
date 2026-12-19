@@ -21,7 +21,7 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 |---|---|---|
 | 获取方式 | App Store 下载，自动更新 | 用上面的公测链接加入 TestFlight |
 | 更新节奏 | 经过完整测试与苹果审核后发布，稳定优先 | 新功能和修复先在这里发布，更新更快，偶有小问题 |
-| 版本 | 1.1.10（117），iPhone、iPad、Mac、Apple TV | 1.1.11（120）已提交公测，实际可用版本以 TestFlight 显示为准 |
+| 版本 | 1.1.11（119），iPhone、iPad、Mac、Apple TV | 1.1.11（120）已开放公测，实际可用版本以 TestFlight 显示为准 |
 | Pro 功能 | 免费体验 30 次，之后可选月付 / 年付 / 终身买断 | 从 120 起，两版共用 30 次体验。测试版关闭购买，原沙盒购买不再解锁 |
 | 网盘 | 不含 Google Drive | 含 Google Drive |
 | 交流群入口 | 无 | 「设置 → 关于」可加入 QQ 群 / Telegram |
@@ -89,7 +89,8 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 - Subtitles stay in place when controls appear. Improved the next episode card and stats overlay in landscape, time toggling on iPad and timeline focus on Apple TV.
 - Clearer episode titles, shuffle mode restoration and direct access to audio effects from slideshows.
 
-### 1.1.11（TestFlight 118）
+### 1.1.11（App Store 119 / TestFlight 118） · iPhone / iPad / Apple TV / Mac
+
 - 改进离线下载列表的备份恢复。撤销清空历史时保留新播放进度，修复移出私密空间后文件未回到原目录的问题。
 - 修复部分 Emby 和 Plex 资料库翻页漏项，改善百度网盘拖动进度后的播放恢复。
 - 同一播放队列切集时保留音量和静音设置。优化画中画、后台播放、逐帧定位、照片预加载、音乐封面和 Apple TV 来源选择焦点。
