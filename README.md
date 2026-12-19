@@ -21,7 +21,7 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 |---|---|---|
 | 获取方式 | App Store 下载，自动更新 | 用上面的公测链接加入 TestFlight |
 | 更新节奏 | 经过完整测试与苹果审核后发布，稳定优先 | 新功能和修复先在这里发布，更新更快，偶有小问题 |
-| 版本 | 1.1.11（119），iPhone、iPad、Mac、Apple TV | 1.1.11（120）已开放公测，实际可用版本以 TestFlight 显示为准 |
+| 版本 | 1.1.11（119），iPhone、iPad、Mac、Apple TV | 1.1.12（123）已提交公测，实际可用版本以 TestFlight 显示为准 |
 | Pro 功能 | 免费体验 30 次，之后可选月付 / 年付 / 终身买断 | 从 120 起，两版共用 30 次体验。测试版关闭购买，原沙盒购买不再解锁 |
 | 网盘 | 不含 Google Drive | 含 Google Drive |
 | 交流群入口 | 无 | 「设置 → 关于」可加入 QQ 群 / Telegram |
@@ -76,6 +76,15 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 - Manage Apple TV sign-ins in Sync & Backup. Local file backups are available on iPhone, iPad and Mac. Open SVPlayer on both devices for the first sync. Shared TVs using the same iCloud account can also receive sign-ins. Private sources, FTP, SFTP and Google Drive are excluded. Turning off Receive Source Authorization on the TV keeps existing sign-ins. Marking a source private on your phone hides it on the TV once the change syncs. Check the confirmation before deleting a source. Deletion can sync across devices.
 
 ## 版本记录 / Release Notes
+
+### 1.1.12（TestFlight 123）
+
+- iPhone 和 iPad 恢复底部玻璃滑块，点按和拖动都能看到选中的标签。Apple TV 增加遥控器焦点高光。
+- 播放、暂停、调节倍速和切换音轨、字幕时，选中状态更直观。进度条标出有效片头片尾区间。
+- 优化首页海报、详情页、收藏与下载状态、文件夹布局及音乐封面的切换动效。识别到终身 Pro 权益后，设置横幅会有一次金色扫光。
+- 沿用 30 次共享体验和各平台开放公测后 7 天到期的规则。测试版不提供购买或沙盒解锁。
+
+The glass tab indicator returns on iPhone and iPad. This build refines playback controls, timeline markers, browsing transitions and Apple TV focus feedback. Recognized lifetime Pro members get a brief gold shimmer in Settings. The shared 30-use trial and seven-day beta window remain unchanged.
 
 ### 1.1.11（TestFlight 120）
 - 测试版与正式版共用 30 次体验。已购买正式版的用户如在测试版中未识别到会员，请回 App Store 正式版恢复购买，无需再次付费。
