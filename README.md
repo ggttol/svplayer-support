@@ -21,7 +21,7 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 |---|---|---|
 | 获取方式 | App Store 下载，自动更新 | 用上面的公测链接加入 TestFlight |
 | 更新节奏 | 经过完整测试与苹果审核后发布，稳定优先 | 新功能和修复先在这里发布，更新更快，偶有小问题 |
-| 版本 | 1.1.12（121），iPhone、iPad、Mac、Apple TV | 1.1.12（124）分平台开放，实际可用版本以 TestFlight 显示为准 |
+| 版本 | 1.1.12（121），iPhone、iPad、Mac、Apple TV | 1.1.13（125）已提交外部审核，实际可用版本以 TestFlight 显示为准 |
 | Pro 功能 | 免费体验 30 次，之后可选月付 / 年付 / 终身买断 | 从 120 起，两版共用 30 次体验。测试版关闭购买，原沙盒购买不再解锁 |
 | 网盘 | 不含 Google Drive | 含 Google Drive |
 | 交流群入口 | 无 | 「设置 → 关于」可加入 QQ 群 / Telegram |
@@ -76,6 +76,14 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 - Manage Apple TV sign-ins in Sync & Backup. Local file backups are available on iPhone, iPad and Mac. Open SVPlayer on both devices for the first sync. Shared TVs using the same iCloud account can also receive sign-ins. Private sources, FTP, SFTP and Google Drive are excluded. Turning off Receive Source Authorization on the TV keeps existing sign-ins. Marking a source private on your phone hides it on the TV once the change syncs. Check the confirmation before deleting a source. Deletion can sync across devices.
 
 ## 版本记录 / Release Notes
+
+### 1.1.13（TestFlight 125 / App Store 审核中）
+
+- 修复播放过程中进度条上下跳动的问题，播放时保持进度条固定。
+- 保留四端统一的玻璃质感播放界面与开屏动画。
+- 修复字幕更新时播放控件位置受到动态内容影响的问题。
+
+Fixes the playback progress bar moving vertically during playback and keeps it anchored while subtitles update. The unified glass playback interface and launch animation remain enabled across iPhone, iPad, Apple TV and Mac.
 
 ### 1.1.12（App Store 121）
 
