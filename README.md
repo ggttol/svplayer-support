@@ -9,7 +9,7 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 - [App Store 下载 SVPlayer](https://apps.apple.com/app/id6834414490)（iPhone / iPad / Apple TV / Mac）
 - TestFlight 公测 / Public beta：<https://testflight.apple.com/join/49dRUA4r>
 - 公测交流群 / Community：QQ 群 138221712 · Telegram（App 内「设置 → 关于」可直接加入）
-- 安卓版下载 / Android download： [官网地址](https://svplayer.gaotao.vip/android/SVPlayer-Android-2.1.60.apk) · [NAS 地址](https://gaotao.cc:8100/svplayer/SVPlayer-Android-2.1.60.apk)（2.1.60）
+- 安卓版下载 / Android download： [官网地址](https://svplayer.gaotao.vip/android/SVPlayer-Android-2.1.61.apk) · [NAS 地址](https://gaotao.cc:8100/svplayer/SVPlayer-Android-2.1.61.apk)（2.1.61）
 
 ## 第三方服务 / Third-party services
 
@@ -77,6 +77,15 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 - Manage Apple TV sign-ins in Sync & Backup. Local file backups are available on iPhone, iPad and Mac. Open SVPlayer on both devices for the first sync. Shared TVs using the same iCloud account can also receive sign-ins. Private sources, FTP, SFTP and Google Drive are excluded. Turning off Receive Source Authorization on the TV keeps existing sign-ins. Marking a source private on your phone hides it on the TV once the change syncs. Check the confirmation before deleting a source. Deletion can sync across devices.
 
 ## 版本记录 / Release Notes
+
+### 2.1.61（Android）
+
+- 修复部分 Android 9 设备无法覆盖安装更新的问题。
+- 全屏播放时隐藏底部进度条，减少观看干扰。
+- 继续修复 Android TV 返回后的焦点恢复和遥控器方向键导航。
+- 发布包增加原生播放库一致性校验，避免发布不完整的 APK。
+
+Fixed update installation failures on some Android 9 devices where the new APK could not replace the installed version. The bottom progress bar is hidden during fullscreen playback. Android TV focus restoration and D-pad navigation after back navigation are improved. Release checks ensure that the APK contains the verified native playback libraries.
 
 ### 2.1.60（Android）
 
