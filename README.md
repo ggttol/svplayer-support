@@ -22,7 +22,7 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 |---|---|---|
 | 获取方式 | App Store 下载，自动更新 | 用上面的公测链接加入 TestFlight |
 | 更新节奏 | 经过完整测试与苹果审核后发布，稳定优先 | 新功能和修复先在这里发布，更新更快，偶有小问题 |
-| 版本 | 1.1.12（121），iPhone、iPad、Mac、Apple TV | 1.1.13（125）已提交外部审核，实际可用版本以 TestFlight 显示为准 |
+| 版本 | 1.1.14（126），iPhone、iPad、Mac、Apple TV | 1.1.13（125），实际可用版本以 TestFlight 显示为准 |
 | Pro 功能 | 免费体验 30 次，之后可选月付 / 年付 / 终身买断 | 从 120 起，两版共用 30 次体验。测试版关闭购买，原沙盒购买不再解锁 |
 | 网盘 | 不含 Google Drive | 含 Google Drive |
 | 交流群入口 | 无 | 「设置 → 关于」可加入 QQ 群 / Telegram |
@@ -109,7 +109,16 @@ Fixed update installation failures on some Android 9 devices where the new APK c
 
 Fixed Android TV focus loss after back navigation on Android 9. Focus is restored after returning from details, direct library browsing, closing the filter layer, and returning from Live, History and Search. The release build also verifies that bundled native playback libraries match the validated sources.
 
-### 1.1.13（TestFlight 125 / App Store 审核中）
+### 1.1.14（App Store 126）
+
+- iPhone、iPad 和 Apple TV 修复部分用户无法购买 SVPlayer Pro 或恢复购买的问题。已购买的用户无需重复付费。
+- Mac 修复播放时进度条上下跳动的问题，优化启动和界面切换动效，为永久 Pro 用户增加金色会员标识。
+
+On iPhone, iPad and Apple TV, this update fixes an issue that prevented some users from purchasing SVPlayer Pro or restoring purchases. Existing customers do not need to pay again.
+
+On Mac, the playback bar stays in place during playback. This update also improves launch and transition animations and adds a gold badge for lifetime Pro members.
+
+### 1.1.13（TestFlight 125 / App Store iPhone、iPad、Apple TV）
 
 - 修复播放过程中进度条上下跳动的问题，播放时保持进度条固定。
 - 保留四端统一的玻璃质感播放界面与开屏动画。
