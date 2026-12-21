@@ -9,7 +9,7 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 - [App Store 下载 SVPlayer](https://apps.apple.com/app/id6834414490)（iPhone / iPad / Apple TV / Mac）
 - TestFlight 公测 / Public beta：<https://testflight.apple.com/join/49dRUA4r>
 - 公测交流群 / Community：QQ 群 138221712 · Telegram（App 内「设置 → 关于」可直接加入）
-- 安卓版下载 / Android download： [NAS 地址](https://gaotao.cc:8100/svplayer/SVPlayer-Android-2.1.62.apk)（2.1.62）
+- 安卓版下载 / Android download [NAS 地址](https://gaotao.cc:8100/svplayer/SVPlayer-Android-2.1.63.apk)（2.1.63）
 
 ## 第三方服务 / Third-party services
 
@@ -77,6 +77,14 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 - Manage Apple TV sign-ins in Sync & Backup. Local file backups are available on iPhone, iPad and Mac. Open SVPlayer on both devices for the first sync. Shared TVs using the same iCloud account can also receive sign-ins. Private sources, FTP, SFTP and Google Drive are excluded. Turning off Receive Source Authorization on the TV keeps existing sign-ins. Marking a source private on your phone hides it on the TV once the change syncs. Check the confirmation before deleting a source. Deletion can sync across devices.
 
 ## 版本记录 / Release Notes
+
+### 2.1.63（Android）
+
+- 媒体库扫描时不再弹出进度提示，也不再显示目录和文件计数。
+- 启动应用、恢复备份或修改库名时不会自动扫描。新增目录时只扫描新目录。
+- 需要查找推荐目录时，在建库向导里点「智能扫描建库」。下拉可增量刷新，设置中仍可全量扫描或停止当前扫描。
+
+Library scans no longer display progress banners or folder and file counts. Starting the app, restoring a backup or renaming a library no longer starts a scan. Adding folders indexes only the new ones. Tap “Scan for libraries” in the setup wizard for suggestions, pull down to refresh, or use Settings to run a full scan or stop the current scan.
 
 ### 2.1.62（Android）
 
