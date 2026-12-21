@@ -9,7 +9,7 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 - [App Store 下载 SVPlayer](https://apps.apple.com/app/id6834414490)（iPhone / iPad / Apple TV / Mac）
 - TestFlight 公测 / Public beta：<https://testflight.apple.com/join/49dRUA4r>
 - 公测交流群 / Community：QQ 群 138221712 · Telegram（App 内「设置 → 关于」可直接加入）
-- 安卓版下载 / Android download： [NAS 地址](https://gaotao.cc:8100/svplayer/SVPlayer-Android-2.1.61.apk)（2.1.61）
+- 安卓版下载 / Android download： [NAS 地址](https://gaotao.cc:8100/svplayer/SVPlayer-Android-2.1.62.apk)（2.1.62）
 
 ## 第三方服务 / Third-party services
 
@@ -77,6 +77,13 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 - Manage Apple TV sign-ins in Sync & Backup. Local file backups are available on iPhone, iPad and Mac. Open SVPlayer on both devices for the first sync. Shared TVs using the same iCloud account can also receive sign-ins. Private sources, FTP, SFTP and Google Drive are excluded. Turning off Receive Source Authorization on the TV keeps existing sign-ins. Marking a source private on your phone hides it on the TV once the change syncs. Check the confirmation before deleting a source. Deletion can sync across devices.
 
 ## 版本记录 / Release Notes
+
+### 2.1.62（Android）
+
+- 修复阿里云盘播放失败问题，保持原画直链优先，避免低速误判后错误切换转码。
+- 停止后台重复扫描，改为用户主动刷新或从设置中发起扫描。
+
+Keeps Aliyun original links as the primary playback path and avoids switching valid but slow links to transcoding. Repeated background library scans are removed. Scanning now starts from an explicit user refresh or Settings action.
 
 ### 2.1.61（Android）
 
