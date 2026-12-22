@@ -22,8 +22,8 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 |---|---|---|
 | 获取方式 | App Store 下载，自动更新 | 用上面的公测链接加入 TestFlight |
 | 更新节奏 | 经过完整测试与苹果审核后发布，稳定优先 | 新功能和修复先在这里发布，更新更快，偶有小问题 |
-| 版本 | 1.1.14（126），iPhone、iPad、Mac、Apple TV | 1.1.13（125），实际可用版本以 TestFlight 显示为准 |
-| Pro 功能 | 免费体验 30 次，之后可选月付 / 年付 / 终身买断 | 从 120 起，两版共用 30 次体验。测试版关闭购买，原沙盒购买不再解锁 |
+| 版本 | 1.1.14（126），iPhone、iPad、Mac、Apple TV | 1.1.15（128）已提交苹果审核，通过前为 1.1.13（125），以 TestFlight 显示为准 |
+| Pro 功能 | 免费体验 30 次，之后可选月付 / 年付 / 终身买断 | 从 128 起，测试版可免费体验 50 次，正式版为 30 次，已用次数合并计算。测试版关闭购买，原沙盒购买不再解锁 |
 | 网盘 | 不含 Google Drive | 含 Google Drive |
 | 交流群入口 | 无 | 「设置 → 关于」可加入 QQ 群 / Telegram |
 | 能否同时安装 | 不能：两者是同一个 App，安装其中一个会替换另一个，来源、收藏、播放进度等数据保留 | 同左 |
@@ -35,7 +35,7 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 | | App Store | TestFlight beta |
 |---|---|---|
 | Updates | Released after full testing and App Review; stability first | New features and fixes land here first; faster, may have rough edges |
-| Pro | 30 free uses, then monthly / yearly / lifetime | From build 120, both versions share 30 free uses. Purchases are disabled in the beta. Past sandbox purchases no longer unlock Pro. |
+| Pro | 30 free uses, then monthly / yearly / lifetime | From build 128, the beta includes 50 free uses and the App Store version 30; used ones count toward both. Purchases are disabled in the beta. Past sandbox purchases no longer unlock Pro. |
 | Google Drive | Not included | Included |
 
 ## 主要功能 / Features
@@ -108,6 +108,18 @@ Fixed update installation failures on some Android 9 devices where the new APK c
 - 修正发布构建路径，确保 APK 内置原生播放库与已验证源码一致。
 
 Fixed Android TV focus loss after back navigation on Android 9. Focus is restored after returning from details, direct library browsing, closing the filter layer, and returning from Live, History and Search. The release build also verifies that bundled native playback libraries match the validated sources.
+
+### 1.1.15（TestFlight 128）
+
+- 媒体库识别大改：国产剧文件夹不再混进电影，“庆余年2”“第01回”“0725”等命名能归到正确的剧和季，剧集不易再分散。
+- 未识别的视频单独放在“未识别”分栏，同一文件夹收成一张卡，点进去可逐个匹配。
+- Apple TV 同步到新媒体库后自动首次扫描。115 文件夹失效时提示重新选择。
+- 播放界面新增“音效”，共 8 种：原声、家庭影院、震撼大片、音乐现场、体育赛事、综艺剧集、人声清晰、夜间观影。切换时不再重新加载影片，手机扬声器和耳机音响分别调音。
+- 中间按钮改为上一集、下一集，快进快退用长按、双击或拖动进度条。画面比例移到右上角。
+- 修复部分影片起播时反复暂停，改进远程视频起播、拖动和音轨选择，修复 Mac 播放时进入睡眠。
+- Emby 可自定义客户端名称和 UA，随来源同步。
+
+Library matching is much improved: films no longer land in drama folders, and irregular names join the right show and season. Unmatched videos get their own section, one card per folder. Apple TV scans newly synced libraries on its own. A new Sound Mode button offers 8 options, tuned separately for speakers and headphones, and switching no longer reloads the video. Previous and next episode buttons replace the 30-second skips, and aspect ratio moved to the top right. Fixed repeated pauses at start and Mac sleep during playback. Emby client name and User-Agent can be customised and sync with sources.
 
 ### 1.1.14（App Store 126）
 
