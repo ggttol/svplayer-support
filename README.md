@@ -22,7 +22,7 @@ SVPlayer is a private cinema player for iPhone, iPad, Mac and Apple TV. Connect 
 |---|---|---|
 | 获取方式 | App Store 下载，自动更新 | 用上面的公测链接加入 TestFlight |
 | 更新节奏 | 经过完整测试与苹果审核后发布，稳定优先 | 新功能和修复先在这里发布，更新更快，偶有小问题 |
-| 版本 | 1.1.14（126），iPhone、iPad、Mac、Apple TV | 1.1.16（133）已提交苹果审核，通过前为 1.1.15（128），以 TestFlight 显示为准 |
+| 版本 | iPhone、iPad、Apple TV 为 1.1.16（134）；Mac 为 1.1.14（126），1.1.16 审核中 | 1.1.16（133），以 TestFlight 显示为准 |
 | Pro 功能 | 免费体验 30 次，之后可选月付 / 年付 / 终身买断 | 从 128 起，测试版可免费体验 50 次，正式版为 30 次，已用次数合并计算。测试版关闭购买，原沙盒购买不再解锁 |
 | 网盘 | 不含 Google Drive | 含 Google Drive |
 | 交流群入口 | 无 | 「设置 → 关于」可加入 QQ 群 / Telegram |
@@ -109,7 +109,7 @@ Fixed update installation failures on some Android 9 devices where the new APK c
 
 Fixed Android TV focus loss after back navigation on Android 9. Focus is restored after returning from details, direct library browsing, closing the filter layer, and returning from Live, History and Search. The release build also verifies that bundled native playback libraries match the validated sources.
 
-### 1.1.16（TestFlight 133）
+### 1.1.16（App Store 134 / TestFlight 133）
 
 - 长按文件夹选“含子目录全部播放”不再只有一部，后面的会按顺序自动接上。
 - 修复 WMV 等格式画面来回跳，以及部分 MKV 打不开或进度不动。
